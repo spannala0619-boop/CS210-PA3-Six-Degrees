@@ -1,0 +1,7 @@
+PERSON Ava Captain of the robotics club
+PERSON Ben Basically lives in the library
+PERSON Cruz Brings snacks to every lab
+
+FRIENDS Ava Ben
+FRIENDS Ben Zoe
+FRIENDS Ava Cruz

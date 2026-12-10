@@ -1,0 +1,34 @@
+PERSON Ava Captain of the robotics club
+PERSON Ben Basically lives in the library
+PERSON Cruz Brings snacks to every lab
+PERSON Dani Always has a phone charger
+PERSON Eli Skateboards to every class
+PERSON Fatima Runs the chess club
+PERSON Gus Has never missed an 8 am
+PERSON Hana Draws on every whiteboard
+PERSON Ivan Knows a shortcut to every building
+PERSON Jade Plays bass in three bands
+PERSON Kai Film major with a drone
+PERSON Luz Paints murals downtown
+PERSON Milo Beach volleyball every Sunday
+PERSON Nia Writes for the campus paper
+PERSON Omar Debate team champion
+PERSON Priya Debate team co-captain
+PERSON Quinn Just transferred this week
+
+FRIENDS Ava Ben
+FRIENDS Ava Cruz
+FRIENDS Ben Cruz
+FRIENDS Ben Dani
+FRIENDS Dani Eli
+FRIENDS Eli Fatima
+FRIENDS Eli Hana
+FRIENDS Fatima Hana
+FRIENDS Fatima Gus
+FRIENDS Gus Ivan
+FRIENDS Jade Kai
+FRIENDS Kai Luz
+FRIENDS Luz Milo
+FRIENDS Milo Jade
+FRIENDS Milo Nia
+FRIENDS Omar Priya

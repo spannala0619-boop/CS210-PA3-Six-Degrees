@@ -1,0 +1,68 @@
+SAMPLE RUN: what it looks like when you type at the keyboard.
+Lines with >> show what the user typed. The >> is NOT printed by the program.
+Program arguments: sdsu_network.txt
+
+Network loaded.
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: >> 1
+First person: >> Ava
+Second person: >> Ivan
+Degrees of separation: 6
+Path: Ava -> Ben -> Dani -> Eli -> Fatima -> Gus -> Ivan
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: >> 1
+First person: >> Cruz
+Second person: >> Hana
+Degrees of separation: 4
+Path: Cruz -> Ben -> Dani -> Eli -> Hana
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: >> 2
+Person: >> Jade
+Friend suggestions for Jade:
+  Luz (2 mutual)
+  Nia (1 mutual)
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: >> 3
+Friend groups: 4
+Group 1 (9): Ava, Ben, Cruz, Dani, Eli, Fatima, Gus, Hana, Ivan
+Group 2 (5): Jade, Kai, Luz, Milo, Nia
+Group 3 (2): Omar, Priya
+Group 4 (1): Quinn
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: >> 6
+Goodbye!

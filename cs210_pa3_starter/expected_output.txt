@@ -1,0 +1,120 @@
+Network loaded.
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: First person: Second person: Degrees of separation: 6
+Path: Ava -> Ben -> Dani -> Eli -> Fatima -> Gus -> Ivan
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: First person: Second person: Ava and Nia are not connected.
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: First person: Second person: That is the same person.
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: First person: Second person: Error: Zed is not in the network.
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: Person: Friend suggestions for Jade:
+  Luz (2 mutual)
+  Nia (1 mutual)
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: Person: Friend suggestions for Quinn:
+  (none)
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: Person: Error: Zed is not in the network.
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: Friend groups: 4
+Group 1 (9): Ava, Ben, Cruz, Dani, Eli, Fatima, Gus, Hana, Ivan
+Group 2 (5): Jade, Kai, Luz, Milo, Nia
+Group 3 (2): Omar, Priya
+Group 4 (1): Quinn
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: People: 17
+Friendships: 16
+Most friends: Ben (Basically lives in the library) with 3
+Names in index: 17
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: Extra credit not done.
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: Please type a number from 1 to 6.
+
+==== MENU ====
+1. Degrees of separation
+2. Friend suggestions
+3. Friend groups
+4. Network stats
+5. Hash report (extra credit)
+6. Quit
+Choose: Goodbye!

@@ -86,7 +86,52 @@ Network::~Network() {
 //       Error: unknown line: <line>
 //   - Return false right after printing any error. Return true at the end.
 bool Network::load(const std::string& fileName) {
-    return false;
+    std::ifstream in(fileName);
+    if (!in.is_open()) {
+        std::cerr << "Unable to open file " << fileName << std::endl;
+        return false;
+    }
+    std::string line;
+
+    while (nextLine(in, line)) {
+        std::string keyword;
+        std::string rest;
+        splitFirst(line, keyword, rest);
+        if (keyword == "PERSON") {
+            std::string name;
+            std::string bio;
+            splitFirst(rest, name, bio);
+            if (index_.count(name) != 0) {
+                std::cout << "Error: " << name << "is listed twice." << std::endl;
+                return false;
+            }
+            int vertex = graph_.addVertex();
+            people_[vertex] = new Person(name, bio);
+            index_[name] = vertex;
+        } else if (keyword == "FRIENDS") {
+            std::string firstName;
+            std::string secondName;
+            splitFirst(rest, firstName, secondName);
+            int first = indexOf(firstName);
+            if (first == -1) {
+                std::cout << "Error: " << firstName << " is not a member of the network." << std::endl;
+                return false;
+            }
+            int second = indexOf(secondName);
+            if (second == -1) {
+                std::cout << "Error: " << secondName << " is not a member of the network." << std::endl;
+                return false;
+            }
+            if (!graph_.addEdge(first, second)) {
+                std::cout << "Error: bad friendship " << firstName << " " << secondName << "." << std::endl;
+                return false;
+            }
+            } else {
+                std::cout << "Error: unknown line: " << line << std::endl;
+                return false;
+        }
+    }
+    return true;
 }
 
 // ===================== SEARCHING =====================

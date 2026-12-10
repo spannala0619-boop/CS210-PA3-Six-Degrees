@@ -188,7 +188,70 @@ void Network::bfs(int start, int* parent, int* dist) const {
 //       Degrees of separation: <d>
 //       Path: <a> -> <name> -> ... -> <b>
 //   Hint: parent[] walks the path BACKWARD, from b to a.
-void Network::degreesOfSeparation(const std::string& a, const std::string& b) const {
+void Network::degreesOfSeparation(const std::string& a,
+                                  const std::string& b) const {
+    int start = indexOf(a);
+
+    if (start == -1) {
+        std::cout << "Error: " << a
+                  << " is not in the network." << std::endl;
+        return;
+    }
+
+    int end = indexOf(b);
+
+    if (end == -1) {
+        std::cout << "Error: " << b
+                  << " is not in the network." << std::endl;
+        return;
+    }
+
+    if (start == end) {
+        std::cout << "That is the same person." << std::endl;
+        return;
+    }
+
+    int n = graph_.numVertices();
+    int* parent = new int[n];
+    int* dist = new int[n];
+
+    bfs(start, parent, dist);
+
+    if (dist[end] == -1) {
+        std::cout << a << " and " << b
+                  << " are not connected." << std::endl;
+    } else {
+        std::cout << "Degrees of separation: "
+                  << dist[end] << std::endl;
+
+        int* path = new int[n];
+        int length = 0;
+
+        int current = end;
+
+        while (current != -1) {
+            path[length] = current;
+            length++;
+            current = parent[current];
+        }
+
+        std::cout << "Path: ";
+
+        for (int i = length - 1; i >= 0; i--) {
+            std::cout << people_[path[i]]->getName();
+
+            if (i != 0) {
+                std::cout << " -> ";
+            }
+        }
+
+        std::cout << std::endl;
+
+        delete[] path;
+    }
+
+    delete[] parent;
+    delete[] dist;
 }
 
 // TODO 11: suggest new friends for name: friends of friends who are not

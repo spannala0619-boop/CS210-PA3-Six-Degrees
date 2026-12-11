@@ -355,8 +355,55 @@ void Network::markGroup(int v, int* group, int groupNumber) const {
 //       Group <g> (<size>): <name>, <name>, ...
 //     with names in vertex order.
 void Network::friendGroups() const {
-}
+    int n = graph_.numVertices();
+    int* group = new int[n];
 
+    for (int v = 0; v < n; v++) {
+        group[v] = 0;
+    }
+
+    int groupCount = 0;
+
+    for (int v = 0; v < n; v++) {
+        if (group[v] == 0) {
+            groupCount++;
+            markGroup(v, group, groupCount);
+        }
+    }
+
+    std::cout << "Friend groups: "
+              << groupCount << std::endl;
+
+    for (int g = 1; g <= groupCount; g++) {
+        int size = 0;
+
+        for (int v = 0; v < n; v++) {
+            if (group[v] == g) {
+                size++;
+            }
+        }
+
+        std::cout << "Group " << g
+                  << " (" << size << "): ";
+
+        bool first = true;
+
+        for (int v = 0; v < n; v++) {
+            if (group[v] == g) {
+                if (!first) {
+                    std::cout << ", ";
+                }
+
+                std::cout << people_[v]->getName();
+                first = false;
+            }
+        }
+
+        std::cout << std::endl;
+    }
+
+    delete[] group;
+}
 // ===================== STATS =====================
 
 // GIVEN. Uses your Graph.

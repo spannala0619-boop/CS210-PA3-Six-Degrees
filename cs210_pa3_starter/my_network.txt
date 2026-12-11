@@ -1,1 +1,34 @@
-PERSON Me Replace this file with YOUR network. See Section 10 of the assignment.
+PERSON Aarav Leads the campus photography club
+PERSON Diya Designs posters for every event
+PERSON Kabir Repairs the club cameras
+PERSON Meera Organizes weekend photo walks
+PERSON Rohan Runs the club social media
+PERSON Anika Teaches portrait photography
+PERSON Vihaan Collects vintage film cameras
+PERSON Isha Writes captions for the club website
+PERSON Arjun Hosts editing workshops
+PERSON Kavya Manages the club calendar
+PERSON Nikhil Brings snacks to every meeting
+PERSON Tara Creates short documentary films
+PERSON Dev Handles the club budget
+PERSON Priya Designs the monthly newsletter
+PERSON Aditya Maintains the club website
+PERSON Sana Plans the annual photo exhibition
+
+FRIENDS Aarav Diya
+FRIENDS Aarav Kabir
+FRIENDS Diya Kabir
+FRIENDS Diya Meera
+FRIENDS Kabir Meera
+FRIENDS Meera Rohan
+FRIENDS Rohan Anika
+FRIENDS Anika Vihaan
+FRIENDS Vihaan Isha
+
+FRIENDS Arjun Kavya
+FRIENDS Kavya Nikhil
+FRIENDS Nikhil Tara
+FRIENDS Tara Dev
+FRIENDS Dev Priya
+FRIENDS Priya Aditya
+FRIENDS Aditya Sana
